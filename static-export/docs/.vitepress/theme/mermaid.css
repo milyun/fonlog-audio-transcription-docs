@@ -1,0 +1,105 @@
+/* Custom styles for Mermaid diagrams */
+.mermaid {
+  /* Make diagrams bigger */
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  
+  /* Center the diagram */
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  
+  /* Add some spacing */
+  margin: 1rem 0 !important;
+  padding: 0.5rem !important;
+  
+  /* Background and border for better visibility */
+  background: rgba(0, 0, 0, 0.02) !important;
+  border-radius: 8px !important;
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Style the SVG inside Mermaid */
+.mermaid svg {
+  /* Make the actual diagram bigger */
+  width: 100% !important;
+  height: auto !important;
+  max-width: 900px !important;
+  min-height: 200px !important;
+  
+  /* Perfect scale - not too big, not too small */
+  transform: scale(1.0) !important;
+  transform-origin: center !important;
+}
+
+/* Style individual nodes to be bigger */
+.mermaid .node rect,
+.mermaid .node polygon,
+.mermaid .node circle,
+.mermaid .node ellipse {
+  /* Perfect border thickness */
+  stroke-width: 2px !important;
+}
+
+/* Make the actual boxes/rectangles bigger by adding padding */
+.mermaid .node rect {
+  rx: 1 !important;
+  ry: 1 !important;
+}
+
+/* Additional styling for better box appearance */
+.mermaid .nodeLabel {
+  /* Add padding inside the boxes */
+  dominant-baseline: central !important;
+  text-anchor: middle !important;
+}
+
+/* Style the text to be bigger and more readable */
+.mermaid .nodeLabel {
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  fill: #2c3e50 !important;
+  /* Enable text wrapping with minimal line spacing */
+  text-anchor: middle !important;
+  dominant-baseline: central !important;
+  line-height: 0 !important;
+}
+
+/* Control spacing for multi-line text */
+.mermaid .nodeLabel tspan {
+  line-height: 0 !important;
+}
+
+/* Ensure minimal spacing between lines */
+.mermaid .nodeLabel foreignObject {
+  line-height: 0 !important;
+}
+
+/* Style the arrows/edges */
+.mermaid .edgePath path {
+  stroke-width: 2px !important;
+  stroke: #3498db !important;
+}
+
+/* Arrow heads */
+.mermaid .arrowheadPath {
+  fill: #3498db !important;
+  stroke: #3498db !important;
+}
+
+/* Dark mode support */
+html.dark .mermaid {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+html.dark .mermaid .nodeLabel {
+  fill: #ecf0f1 !important;
+}
+
+html.dark .mermaid .edgePath path,
+html.dark .mermaid .arrowheadPath {
+  stroke: #74b9ff !important;
+  fill: #74b9ff !important;
+}
