@@ -64,8 +64,8 @@ export default defineConfig({
           text: 'User Flows',
           items: [
             { text: 'Time Study Recording', link: '/user-flows/time-study' },
-            { text: 'Activity ActBox Recording', link: '/user-flows/activity-actbox-recording' },
-            { text: 'AI Voice Interaction', link: '/user-flows/ai-interaction' }
+            { text: 'Manual Recording', link: '/user-flows/manual-recording' },
+            { text: 'AI Interaction', link: '/user-flows/ai-interaction' }
           ]
         }
       ]
