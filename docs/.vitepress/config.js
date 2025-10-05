@@ -5,6 +5,7 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   title: 'Fonlog Audio Transcription Features',
   description: 'Documentation for audio recording and transcription',
+  base: '/fonlog-audio-transcription-docs/', // GitHub Pages base URL
   
   markdown: {
     config: (md) => {
